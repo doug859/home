@@ -1,217 +1,460 @@
+
 <!DOCTYPE html>
-<html lang="pt-br">
+<html lang="pt-BR">
 
 <head>
-    <meta charset="utf-8">
-    <title>Douglas Medeiros Marketing Digital</title>
-    <meta name="description" content="Douglas Medeiros Marketing Digital em São Benedito">
-    <meta name="p:domain_verify" content="20d2ab56dc888550c751c04b90dace95" />
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Douglas Medeiros | Marketing Digital</title>
+
+    <meta name="description"
+        content="Douglas Medeiros Marketing Digital: estratégias, tecnologia, inteligência artificial, negócios e conhecimento digital.">
+
+    <meta name="author" content="Douglas Medeiros">
+    <meta name="theme-color" content="#17142e">
+
     <link rel="icon" href="android-icon-36x36.png">
-    <link rel="stylesheet" type="text/css" href="style.css">
-    <title>Dia-a-dia Criações On-line</title>
-    <meta charset="utf-8">
 
     <style>
-        /*Limpar formatações padrão*/
         * {
             margin: 0;
             padding: 0;
+            box-sizing: border-box;
         }
 
         body {
-            font-size: 1em;
-            font-family: "Trebuchet MS", Helvetica, sans-serif;
-            background: #e6e6e6;
-        }
-
-        #area-cabecalho {
-            background-color: #7B68EE;
-            padding: 18px;
-            text-align: center;
-
-        }
-
-        #area-logo,
-        #area-menu {
-            padding: 10px;
-        }
-
-        #area-principal {
-            width: 920px;
-            margin: 0 auto;
-            padding: 15px;
-        }
-
-        #area-postagens {
-            width: 640px;
-            float: left;
-
-        }
-
-        .postagem {
-            padding: 20px;
-            margin-bottom: 20px;
-            background: white;
-        }
-
-        .conteudo-lateral {
-            background: white;
-            padding: 10px;
-            margin-bottom: 10px;
-            width: 240px;
-            float: right;
-
-
-        }
-
-        #rodape {
-            clear: both;
-            text-align: center;
-            padding: 15px;
-            background: #5F9EA0;
-        }
-
-        .postagem-lateral {
-            font-size: 0.8em;
-            padding: 5px;
-            border-bottom: 1px dotted #ccc;
-            background: white;
+            font-family: Arial, Helvetica, sans-serif;
+            background: #f4f5fa;
+            color: #25243a;
+            line-height: 1.7;
         }
 
         a {
             text-decoration: none;
         }
 
-        a:link,
-        a:visited {
-            color: #7B68EE;
+        /* CABEÇALHO */
+
+        header {
+            background: #17142e;
+            color: white;
+            padding: 20px 7%;
         }
 
-        a:hover {
-            text-decoration: underline;
+        .topo {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 20px;
         }
 
-        #area-cabecalho a:link,
-        #area-cabecalho a:visited {
-            color: #fff;
-            padding: 8px 12px
+        .logo {
+            font-size: 25px;
+            font-weight: bold;
         }
 
-        #area-cabecalho a:hover {
-            color: #7B68EE;
-            background: #FF4500;
-            text-decoration: none;
+        .logo span {
+            color: #a78bfa;
         }
 
-        h1 {
-            color: #000000;
-            font-size: 2.5em;
+        nav {
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
         }
 
-        h3 {
-            color: #ffffff;
-            background: rgb(34, 1, 1);
-            padding: 5px;
+        nav a {
+            color: white;
+            font-weight: bold;
+            transition: 0.3s;
         }
 
-        .branco {
-            color: rgb(253, 253, 253);
+        nav a:hover {
+            color: #a78bfa;
         }
 
-        .data-postagem {
-            font-size: 0.8em;
-            border-bottom: 1px solid #b4f4f8;
-            padding-bottom: 10px;
-            margin-bottom: 10px;
-            display: block;
+        /* APRESENTAÇÃO */
 
+        .hero {
+            background: linear-gradient(135deg, #241b4b, #5141a5);
+            color: white;
+            text-align: center;
+            padding: 90px 20px;
+        }
+
+        .hero h1 {
+            font-size: clamp(30px, 5vw, 48px);
+            margin-bottom: 15px;
+        }
+
+        .hero p {
+            font-size: 18px;
+            max-width: 700px;
+            margin: 0 auto 25px;
+        }
+
+        .botao {
+            display: inline-block;
+            background: #a78bfa;
+            color: #17142e;
+            padding: 12px 25px;
+            border-radius: 8px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .botao:hover {
+            background: white;
+            transform: translateY(-2px);
+        }
+
+        /* CONTEÚDO */
+
+        .container {
+            max-width: 1150px;
+            margin: 45px auto;
+            padding: 0 20px;
+        }
+
+        .titulo-secao {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        .titulo-secao h2 {
+            font-size: 30px;
+            color: #30245f;
+        }
+
+        .titulo-secao p {
+            color: #666;
+        }
+
+        .grade {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 25px;
+        }
+
+        .card {
+            background: white;
+            border-radius: 12px;
+            padding: 25px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06);
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+        }
+
+        .card h3 {
+            color: #5141a5;
+            margin-bottom: 12px;
+        }
+
+        .card p {
+            color: #555;
+        }
+
+        /* SOBRE */
+
+        .sobre {
+            background: white;
+            padding: 35px;
+            border-radius: 12px;
+            margin-bottom: 40px;
+        }
+
+        .sobre h2 {
+            color: #30245f;
+            margin-bottom: 15px;
+        }
+
+        /* 8 PS */
+
+        .lista-ps {
+            list-style: none;
+        }
+
+        .lista-ps li {
+            background: #f0edff;
+            padding: 10px 15px;
+            margin: 8px 0;
+            border-radius: 6px;
+        }
+
+        .lista-ps strong {
+            color: #5141a5;
+        }
+
+        /* PRODUTOS */
+
+        .produtos {
+            background: #eae6ff;
+            text-align: center;
+            padding: 50px 20px;
+        }
+
+        .produtos h2 {
+            color: #30245f;
+            margin-bottom: 15px;
+        }
+
+        /* REDES SOCIAIS */
+
+        .redes {
+            text-align: center;
+            padding: 45px 20px;
+        }
+
+        .redes a {
+            display: inline-block;
+            margin: 8px;
+            padding: 10px 18px;
+            background: #30245f;
+            color: white;
+            border-radius: 7px;
+            font-weight: bold;
+        }
+
+        .redes a:hover {
+            background: #7658cf;
+        }
+
+        /* RODAPÉ */
+
+        footer {
+            background: #17142e;
+            color: white;
+            text-align: center;
+            padding: 25px;
+        }
+
+        footer span {
+            color: #a78bfa;
+        }
+
+        /* CELULARES */
+
+        @media (max-width: 600px) {
+            header {
+                padding: 20px;
+            }
+
+            .topo {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            nav {
+                justify-content: center;
+                gap: 12px;
+            }
+
+            .hero {
+                padding: 60px 20px;
+            }
+
+            .container {
+                margin: 30px auto;
+            }
+
+            .sobre {
+                padding: 22px;
+            }
         }
     </style>
 </head>
 
 <body>
 
-    <div id="area-cabecalho">
+    <!-- CABEÇALHO -->
+    <header>
+        <div class="topo">
 
-        <div id="area=logo">
-            <h1><span class="branco">Douglas Medeiros</span>Marketing Digital</h1>
+            <div class="logo">
+                Douglas Medeiros <span>Marketing Digital</span>
+            </div>
+
+            <nav aria-label="Menu principal">
+                <a href="#inicio">Início</a>
+                <a href="#sobre">Sobre</a>
+                <a href="#marketing">Marketing</a>
+                <a href="#produtos">Produtos</a>
+                <a href="#contato">Contato</a>
+            </nav>
+
         </div>
-        <div id="area-menu">
-            <a href="index.html">Home</a>
-            <a href="https://www.facebook.com/serradaibiapabadigital">Facebook</a>
-            <a href="https://mycollection.shop/medeirosmarketingdigital">Coleção de Podutos</a>
-            <a href="https://www.instagram.com/marketing_global_youtube/">Instagram</a>
-        </div>
+    </header>
 
+    <!-- APRESENTAÇÃO -->
+    <section class="hero" id="inicio">
 
-    </div>
-    <div id="area-principal">
+        <h1>Marketing Digital, Tecnologia e Inovação</h1>
 
-        <div id="area-postagens">
+        <p>
+            Estratégias digitais, inteligência artificial,
+            conhecimento, tecnologia e oportunidades para
+            transformar ideias em resultados.
+        </p>
 
-            <!-- Abertura postagem -->
-            <div class="postagem">
-                <h3>Nessa coleção você vai encontrar os melhores produtos com as melhores opções para sua aquisição.
-                </h3>
-                <span>Postado em 04 Dezembro de 2022</span>
-                <img src="img/Logo.jpg" width="619">
+        <a class="botao"
+           href="https://mycollection.shop/medeirosmarketingdigital"
+           target="_blank"
+           rel="noopener noreferrer">
+            Conheça nossos produtos
+        </a>
 
-            </div><!-- Fechamento postagem-->
-            <!-- Abertura postagem -->
-            <div class="postagem">
-                <a href="https://mycollection.shop/medeirosmarketingdigital">Link de Produtos</a>
-                <span>Postado em 04 Dezembro de 2022</span>
-                <h3>O que é a análise de SWOT?</h3>
-                <p>
-                    Análise ou matriz SWOT – em português, análise ou matriz FOFA – é um método de planejamento
-                    estratégico que engloba a análise de cenários para tomada de decisões, observando 4 fatores. São
-                    eles, em inglês: Strengths, Weaknesses, Opportunities e Threats. Em português: Forças,
-                    Oportunidades, Fraquezas e Ameaças.</p>
-            </div><!-- Fechamento postagem-->
-        </div>
-        <div class="conteudo-lateral">
-            <a href="https://mycollection.shop/medeirosmarketingdigital">Link de Produtos</a>
-            <div class="postagem-lateral">
-                <h3>Quais são os 8 Ps do marketing digital?
-                    <hr>
-                    01 Pesquisa.
-                    <hr>
-                    02 Planejamento.
-                    <hr>
-                    03 Produção.
-                    <hr>
-                    04 Publicação.
-                    <hr>
-                    05 Promoção.
-                    <hr>
-                    06 Propagação.
-                    <hr>
-                    07 Personalização.
-                    <hr>
-                    08 Precisão.
-                </h3>
+    </section>
+
+    <main class="container">
+
+        <!-- SOBRE -->
+        <section class="sobre" id="sobre">
+
+            <h2>Douglas Medeiros Marketing Digital</h2>
+
+            <p>
+                Bem-vindo ao nosso espaço de conhecimento!
+                Aqui você encontra conteúdos sobre marketing digital,
+                planejamento estratégico, tecnologia, inteligência
+                artificial e desenvolvimento de negócios.
+            </p>
+
+        </section>
+
+        <!-- MARKETING -->
+        <section id="marketing">
+
+            <div class="titulo-secao">
+                <h2>Conhecimento em Marketing Digital</h2>
+                <p>Estratégia, planejamento e resultados.</p>
+            </div>
+
+            <div class="grade">
+
+                <article class="card">
+                    <h3>Análise SWOT</h3>
+
+                    <p>
+                        A análise SWOT, também conhecida como FOFA,
+                        é uma ferramenta de planejamento estratégico
+                        que identifica forças, fraquezas,
+                        oportunidades e ameaças de um negócio.
+                    </p>
+                </article>
+
+                <article class="card">
+                    <h3>Marketing Estratégico</h3>
+
+                    <p>
+                        Planejamento, posicionamento de marca,
+                        análise de mercado e estratégias para
+                        conquistar clientes e desenvolver negócios.
+                    </p>
+                </article>
+
+                <article class="card">
+                    <h3>Tecnologia e Inteligência Artificial</h3>
+
+                    <p>
+                        Descubra como a tecnologia, a automação
+                        e a inteligência artificial podem contribuir
+                        para a transformação digital.
+                    </p>
+                </article>
 
             </div>
 
+        </section>
 
-            <a href="https://mycollection.shop/medeirosmarketingdigital">Site de Produtos</a>
-            <div class="postagem-lateral">
-                <h4>Qual a importância da análise dos 8 P's do marketing?
-                    O método 8ps direciona formas e passos para o bom andamento e resultado das estratégias do
-                    marketing, sendo percebida como um complemento do 4ps do marketing tradicional, esse modelo foca
-                    mais nas mídias digitais, buscado acompanhar as novas formas de comunicação com o cliente.</h4>
-                <hr>
-                <a href="https://mycollection.shop/medeirosmarketingdigital">Coleção de Produtos</a>
-                <img src="img/cl.png" width="240">
+        <!-- 8 PS -->
+        <section class="container" id="ps">
+
+            <div class="titulo-secao">
+                <h2>Os 8 Ps do Marketing Digital</h2>
+                <p>Conheça os principais elementos dessa metodologia.</p>
             </div>
+
+            <div class="card">
+
+                <ul class="lista-ps">
+                    <li><strong>01. Pesquisa:</strong> Conhecer o mercado e o consumidor.</li>
+                    <li><strong>02. Planejamento:</strong> Definir objetivos e estratégias.</li>
+                    <li><strong>03. Produção:</strong> Desenvolver conteúdos e soluções.</li>
+                    <li><strong>04. Publicação:</strong> Distribuir conteúdos nos canais digitais.</li>
+                    <li><strong>05. Promoção:</strong> Divulgar produtos e serviços.</li>
+                    <li><strong>06. Propagação:</strong> Estimular o compartilhamento.</li>
+                    <li><strong>07. Personalização:</strong> Adaptar a comunicação ao público.</li>
+                    <li><strong>08. Precisão:</strong> Mensurar resultados e otimizar estratégias.</li>
+                </ul>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- PRODUTOS -->
+    <section class="produtos" id="produtos">
+
+        <h2>Conheça nossa coleção de produtos</h2>
+
+        <p>
+            Confira produtos, ofertas e recomendações
+            selecionadas para você.
+        </p>
+
+        <br>
+
+        <a class="botao"
+           href="https://mycollection.shop/medeirosmarketingdigital"
+           target="_blank"
+           rel="noopener noreferrer">
+            Acessar coleção
+        </a>
+
+    </section>
+
+    <!-- REDES SOCIAIS -->
+    <section class="redes" id="contato">
+
+        <div class="titulo-secao">
+            <h2>Conecte-se comigo</h2>
+            <p>Acompanhe nossos conteúdos nas redes sociais.</p>
         </div>
-    </div>
 
-    <div id="rodape">
-        Desenvolvido por Douglas Medeiros Marketing Digital
-    </div>
+        <a href="https://www.facebook.com/serradaibiapabadigital"
+           target="_blank" rel="noopener noreferrer">
+            Facebook
+        </a>
 
-    </div>
+        <a href="https://www.instagram.com/marketing_global_youtube/"
+           target="_blank" rel="noopener noreferrer">
+            Instagram
+        </a>
+
+        <a href="https://mycollection.shop/medeirosmarketingdigital"
+           target="_blank" rel="noopener noreferrer">
+            Produtos
+        </a>
+
+    </section>
+
+    <!-- RODAPÉ -->
+    <footer>
+
+        <p>
+            Desenvolvido por
+            <span>Douglas Medeiros Marketing Digital</span>
+        </p>
+
+        <p>© 2026 - Todos os direitos reservados.</p>
+
+    </footer>
+
 </body>
-
 </html>
