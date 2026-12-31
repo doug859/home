@@ -14,13 +14,17 @@
     <meta name="author" content="Douglas Medeiros">
     <meta name="theme-color" content="#17142e">
 
-    <link rel="icon" href="android-icon-36x36.png">
+    <link rel="icon" href="./android-icon-36x36.png" type="image/png">
 
     <style>
         * {
             margin: 0;
             padding: 0;
             box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
         }
 
         body {
@@ -190,17 +194,23 @@
             color: #5141a5;
         }
 
-        /* PRODUTOS */
+        /* YOUTUBE E PRODUTOS */
 
-        .produtos {
+        .youtube {
             background: #eae6ff;
             text-align: center;
-            padding: 50px 20px;
+            padding: 55px 20px;
         }
 
-        .produtos h2 {
+        .youtube h2 {
             color: #30245f;
+            font-size: 30px;
             margin-bottom: 15px;
+        }
+
+        .youtube p {
+            color: #555;
+            margin-bottom: 20px;
         }
 
         /* REDES SOCIAIS */
@@ -218,6 +228,7 @@
             color: white;
             border-radius: 7px;
             font-weight: bold;
+            transition: 0.3s;
         }
 
         .redes a:hover {
@@ -237,9 +248,10 @@
             color: #a78bfa;
         }
 
-        /* CELULARES */
+        /* RESPONSIVIDADE */
 
         @media (max-width: 600px) {
+
             header {
                 padding: 20px;
             }
@@ -247,6 +259,10 @@
             .topo {
                 flex-direction: column;
                 text-align: center;
+            }
+
+            .logo {
+                font-size: 21px;
             }
 
             nav {
@@ -258,6 +274,10 @@
                 padding: 60px 20px;
             }
 
+            .hero p {
+                font-size: 16px;
+            }
+
             .container {
                 margin: 30px auto;
             }
@@ -265,13 +285,20 @@
             .sobre {
                 padding: 22px;
             }
+
+            .titulo-secao h2,
+            .youtube h2 {
+                font-size: 25px;
+            }
         }
+
     </style>
 </head>
 
 <body>
 
     <!-- CABEÇALHO -->
+
     <header>
         <div class="topo">
 
@@ -283,7 +310,8 @@
                 <a href="#inicio">Início</a>
                 <a href="#sobre">Sobre</a>
                 <a href="#marketing">Marketing</a>
-                <a href="#produtos">Produtos</a>
+                <a href="#ps">8 Ps</a>
+                <a href="#youtube">YouTube</a>
                 <a href="#contato">Contato</a>
             </nav>
 
@@ -291,6 +319,7 @@
     </header>
 
     <!-- APRESENTAÇÃO -->
+
     <section class="hero" id="inicio">
 
         <h1>Marketing Digital, Tecnologia e Inovação</h1>
@@ -305,7 +334,9 @@
            href="https://mycollection.shop/medeirosmarketingdigital"
            target="_blank"
            rel="noopener noreferrer">
+
             Conheça nossos produtos
+
         </a>
 
     </section>
@@ -313,6 +344,7 @@
     <main class="container">
 
         <!-- SOBRE -->
+
         <section class="sobre" id="sobre">
 
             <h2>Douglas Medeiros Marketing Digital</h2>
@@ -327,16 +359,21 @@
         </section>
 
         <!-- MARKETING -->
+
         <section id="marketing">
 
             <div class="titulo-secao">
+
                 <h2>Conhecimento em Marketing Digital</h2>
+
                 <p>Estratégia, planejamento e resultados.</p>
+
             </div>
 
             <div class="grade">
 
                 <article class="card">
+
                     <h3>Análise SWOT</h3>
 
                     <p>
@@ -345,9 +382,11 @@
                         que identifica forças, fraquezas,
                         oportunidades e ameaças de um negócio.
                     </p>
+
                 </article>
 
                 <article class="card">
+
                     <h3>Marketing Estratégico</h3>
 
                     <p>
@@ -355,9 +394,11 @@
                         análise de mercado e estratégias para
                         conquistar clientes e desenvolver negócios.
                     </p>
+
                 </article>
 
                 <article class="card">
+
                     <h3>Tecnologia e Inteligência Artificial</h3>
 
                     <p>
@@ -365,6 +406,7 @@
                         e a inteligência artificial podem contribuir
                         para a transformação digital.
                     </p>
+
                 </article>
 
             </div>
@@ -372,24 +414,63 @@
         </section>
 
         <!-- 8 PS -->
-        <section class="container" id="ps">
+
+        <section id="ps">
 
             <div class="titulo-secao">
+
                 <h2>Os 8 Ps do Marketing Digital</h2>
-                <p>Conheça os principais elementos dessa metodologia.</p>
+
+                <p>
+                    Conheça os principais elementos dessa metodologia.
+                </p>
+
             </div>
 
             <div class="card">
 
                 <ul class="lista-ps">
-                    <li><strong>01. Pesquisa:</strong> Conhecer o mercado e o consumidor.</li>
-                    <li><strong>02. Planejamento:</strong> Definir objetivos e estratégias.</li>
-                    <li><strong>03. Produção:</strong> Desenvolver conteúdos e soluções.</li>
-                    <li><strong>04. Publicação:</strong> Distribuir conteúdos nos canais digitais.</li>
-                    <li><strong>05. Promoção:</strong> Divulgar produtos e serviços.</li>
-                    <li><strong>06. Propagação:</strong> Estimular o compartilhamento.</li>
-                    <li><strong>07. Personalização:</strong> Adaptar a comunicação ao público.</li>
-                    <li><strong>08. Precisão:</strong> Mensurar resultados e otimizar estratégias.</li>
+
+                    <li>
+                        <strong>01. Pesquisa:</strong>
+                        Conhecer o mercado e o consumidor.
+                    </li>
+
+                    <li>
+                        <strong>02. Planejamento:</strong>
+                        Definir objetivos e estratégias.
+                    </li>
+
+                    <li>
+                        <strong>03. Produção:</strong>
+                        Desenvolver conteúdos e soluções.
+                    </li>
+
+                    <li>
+                        <strong>04. Publicação:</strong>
+                        Distribuir conteúdos nos canais digitais.
+                    </li>
+
+                    <li>
+                        <strong>05. Promoção:</strong>
+                        Divulgar produtos e serviços.
+                    </li>
+
+                    <li>
+                        <strong>06. Propagação:</strong>
+                        Estimular o compartilhamento.
+                    </li>
+
+                    <li>
+                        <strong>07. Personalização:</strong>
+                        Adaptar a comunicação ao público.
+                    </li>
+
+                    <li>
+                        <strong>08. Precisão:</strong>
+                        Mensurar resultados e otimizar estratégias.
+                    </li>
+
                 </ul>
 
             </div>
@@ -398,8 +479,9 @@
 
     </main>
 
-    <!-- PRODUTOS -->
-    <section class="produtos" id="produtos">
+    <!-- YOUTUBE E PRODUTOS -->
+
+    <section class="youtube" id="youtube">
 
         <h2>Conheça nossa coleção de produtos</h2>
 
@@ -408,43 +490,70 @@
             selecionadas para você.
         </p>
 
-        <br>
-
         <a class="botao"
            href="https://mycollection.shop/medeirosmarketingdigital"
            target="_blank"
            rel="noopener noreferrer">
-            Acessar coleção
+
+            Conheça nossos produtos
+
+        </a>
+
+        <br><br>
+
+        <a class="botao"
+           href="https://www.youtube.com/@MarketingGlobalDigital"
+           target="_blank"
+           rel="noopener noreferrer">
+
+            Canal no YouTube
+
         </a>
 
     </section>
 
     <!-- REDES SOCIAIS -->
+
     <section class="redes" id="contato">
 
         <div class="titulo-secao">
+
             <h2>Conecte-se comigo</h2>
-            <p>Acompanhe nossos conteúdos nas redes sociais.</p>
+
+            <p>
+                Acompanhe nossos conteúdos nas redes sociais.
+            </p>
+
         </div>
 
-        <a href="https://www.facebook.com/serradaibiapabadigital"
-           target="_blank" rel="noopener noreferrer">
+        <a href="https://www.facebook.com/douglas.rodrigues.medeiros.2025"
+           target="_blank"
+           rel="noopener noreferrer">
+
             Facebook
+
         </a>
 
         <a href="https://www.instagram.com/marketing_global_youtube/"
-           target="_blank" rel="noopener noreferrer">
+           target="_blank"
+           rel="noopener noreferrer">
+
             Instagram
+
         </a>
 
-        <a href="https://mycollection.shop/medeirosmarketingdigital"
-           target="_blank" rel="noopener noreferrer">
-            Produtos
+        <a href="https://www.youtube.com/@MarketingGlobalDigital"
+           target="_blank"
+           rel="noopener noreferrer">
+
+            YouTube
+
         </a>
 
     </section>
 
     <!-- RODAPÉ -->
+
     <footer>
 
         <p>
@@ -452,7 +561,9 @@
             <span>Douglas Medeiros Marketing Digital</span>
         </p>
 
-        <p>© 2026 - Todos os direitos reservados.</p>
+        <p>
+            © 2026 - Todos os direitos reservados.
+        </p>
 
     </footer>
 
