@@ -6,13 +6,13 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Douglas Medeiros | Marketing Digital</title>
+    <title>Douglas Medeiros | Marketing Digital Global</title>
 
     <meta name="description"
         content="Douglas Medeiros Marketing Digital: estratégias, tecnologia, inteligência artificial, negócios e conhecimento digital.">
 
     <meta name="author" content="Douglas Medeiros">
-    <meta name="theme-color" content="#17142e">
+    <meta name="theme-color" content="#05080f">
 
     <link rel="icon" href="./android-icon-36x36.png" type="image/png">
 
@@ -29,8 +29,8 @@
 
         body {
             font-family: Arial, Helvetica, sans-serif;
-            background: #f4f5fa;
-            color: #25243a;
+            background: #05080f;
+            color: #d8eaff;
             line-height: 1.7;
         }
 
@@ -41,9 +41,11 @@
         /* CABEÇALHO */
 
         header {
-            background: #1f51ff;
-            color: white;
+            background: #03060b;
+            color: #00bfff;
             padding: 20px 7%;
+            border-bottom: 1px solid #00bfff;
+            box-shadow: 0 0 15px rgba(0, 191, 255, 0.35);
         }
 
         .topo {
@@ -57,10 +59,11 @@
         .logo {
             font-size: 25px;
             font-weight: bold;
+            text-shadow: 0 0 10px #00bfff;
         }
 
         .logo span {
-            color: #a78bfa;
+            color: #ffffff;
         }
 
         nav {
@@ -70,48 +73,63 @@
         }
 
         nav a {
-            color: white;
+            color: #d8eaff;
             font-weight: bold;
             transition: 0.3s;
         }
 
         nav a:hover {
-            color: #a78bfa;
+            color: #00bfff;
+            text-shadow: 0 0 12px #00bfff;
         }
 
         /* APRESENTAÇÃO */
 
         .hero {
-            background: linear-gradient(135deg, #241b4b, #5141a5);
+            background:
+                radial-gradient(ellipse at center, #102b50 0%, #071323 45%, #03060b 100%);
             color: white;
             text-align: center;
             padding: 90px 20px;
+            border-bottom: 1px solid #0077ff;
         }
 
         .hero h1 {
             font-size: clamp(30px, 5vw, 48px);
             margin-bottom: 15px;
+            color: #ffffff;
+            text-shadow:
+                0 0 5px #00bfff,
+                0 0 15px #0077ff,
+                0 0 30px #0066ff;
         }
 
         .hero p {
             font-size: 18px;
             max-width: 700px;
             margin: 0 auto 25px;
+            color: #c5e5ff;
         }
 
         .botao {
             display: inline-block;
-            background: #a78bfa;
-            color: #17142e;
+            background: #00bfff;
+            color: #020711;
             padding: 12px 25px;
-            border-radius: 8px;
+            border: 1px solid #8ceaff;
+            border-radius: 5px;
             font-weight: bold;
+            box-shadow: 0 0 10px #00bfff,
+                        0 0 25px rgba(0, 191, 255, 0.45);
             transition: 0.3s;
         }
 
         .botao:hover {
-            background: white;
-            transform: translateY(-2px);
+            background: #ffffff;
+            color: #0066ff;
+            transform: translateY(-3px);
+            box-shadow: 0 0 15px #00bfff,
+                        0 0 35px #0077ff;
         }
 
         /* CONTEÚDO */
@@ -129,11 +147,12 @@
 
         .titulo-secao h2 {
             font-size: 30px;
-            color: #30245f;
+            color: #00bfff;
+            text-shadow: 0 0 12px rgba(0, 191, 255, 0.5);
         }
 
         .titulo-secao p {
-            color: #666;
+            color: #a8c9e8;
         }
 
         .grade {
@@ -143,38 +162,46 @@
         }
 
         .card {
-            background: white;
-            border-radius: 12px;
+            background: linear-gradient(145deg, #101b2d, #070d18);
+            border: 1px solid #0066ff;
+            border-radius: 10px;
             padding: 25px;
-            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06);
+            box-shadow: 0 0 12px rgba(0, 102, 255, 0.18);
             transition: 0.3s;
         }
 
         .card:hover {
             transform: translateY(-5px);
+            border-color: #00bfff;
+            box-shadow: 0 0 15px #0077ff,
+                        0 0 30px rgba(0, 191, 255, 0.25);
         }
 
         .card h3 {
-            color: #5141a5;
+            color: #00bfff;
             margin-bottom: 12px;
+            text-shadow: 0 0 8px rgba(0, 191, 255, 0.5);
         }
 
         .card p {
-            color: #555;
+            color: #c0d6eb;
         }
 
         /* SOBRE */
 
         .sobre {
-            background: white;
+            background: #0c1728;
+            border: 1px solid #0066ff;
             padding: 35px;
-            border-radius: 12px;
+            border-radius: 10px;
             margin-bottom: 40px;
+            box-shadow: 0 0 15px rgba(0, 102, 255, 0.2);
         }
 
         .sobre h2 {
-            color: #30245f;
+            color: #00bfff;
             margin-bottom: 15px;
+            text-shadow: 0 0 10px #0077ff;
         }
 
         /* 8 PS */
@@ -184,32 +211,37 @@
         }
 
         .lista-ps li {
-            background: #f0edff;
+            background: #101f35;
+            border-left: 3px solid #00bfff;
             padding: 10px 15px;
             margin: 8px 0;
-            border-radius: 6px;
+            border-radius: 4px;
+            color: #d8eaff;
         }
 
         .lista-ps strong {
-            color: #5141a5;
+            color: #00bfff;
         }
 
         /* YOUTUBE E PRODUTOS */
 
         .youtube {
-            background: #eae6ff;
+            background: linear-gradient(135deg, #0a1930, #03060b);
             text-align: center;
             padding: 55px 20px;
+            border-top: 1px solid #0077ff;
+            border-bottom: 1px solid #0077ff;
         }
 
         .youtube h2 {
-            color: #30245f;
+            color: #00bfff;
             font-size: 30px;
             margin-bottom: 15px;
+            text-shadow: 0 0 12px #0077ff;
         }
 
         .youtube p {
-            color: #555;
+            color: #c0d6eb;
             margin-bottom: 20px;
         }
 
@@ -218,34 +250,40 @@
         .redes {
             text-align: center;
             padding: 45px 20px;
+            background: #05080f;
         }
 
         .redes a {
             display: inline-block;
             margin: 8px;
             padding: 10px 18px;
-            background: #30245f;
-            color: white;
-            border-radius: 7px;
+            background: #101f35;
+            border: 1px solid #0077ff;
+            color: #00bfff;
+            border-radius: 5px;
             font-weight: bold;
             transition: 0.3s;
         }
 
         .redes a:hover {
-            background: #7658cf;
+            background: #00bfff;
+            color: #020711;
+            box-shadow: 0 0 15px #00bfff;
         }
 
         /* RODAPÉ */
 
         footer {
-            background: #17142e;
-            color: white;
+            background: #02050a;
+            color: #a8c9e8;
             text-align: center;
             padding: 25px;
+            border-top: 1px solid #00bfff;
         }
 
         footer span {
-            color: #a78bfa;
+            color: #00bfff;
+            text-shadow: 0 0 10px #0077ff;
         }
 
         /* RESPONSIVIDADE */
@@ -431,45 +469,14 @@
 
                 <ul class="lista-ps">
 
-                    <li>
-                        <strong>01. Pesquisa:</strong>
-                        Conhecer o mercado e o consumidor.
-                    </li>
-
-                    <li>
-                        <strong>02. Planejamento:</strong>
-                        Definir objetivos e estratégias.
-                    </li>
-
-                    <li>
-                        <strong>03. Produção:</strong>
-                        Desenvolver conteúdos e soluções.
-                    </li>
-
-                    <li>
-                        <strong>04. Publicação:</strong>
-                        Distribuir conteúdos nos canais digitais.
-                    </li>
-
-                    <li>
-                        <strong>05. Promoção:</strong>
-                        Divulgar produtos e serviços.
-                    </li>
-
-                    <li>
-                        <strong>06. Propagação:</strong>
-                        Estimular o compartilhamento.
-                    </li>
-
-                    <li>
-                        <strong>07. Personalização:</strong>
-                        Adaptar a comunicação ao público.
-                    </li>
-
-                    <li>
-                        <strong>08. Precisão:</strong>
-                        Mensurar resultados e otimizar estratégias.
-                    </li>
+                    <li><strong>01. Pesquisa:</strong> Conhecer o mercado e o consumidor.</li>
+                    <li><strong>02. Planejamento:</strong> Definir objetivos e estratégias.</li>
+                    <li><strong>03. Produção:</strong> Desenvolver conteúdos e soluções.</li>
+                    <li><strong>04. Publicação:</strong> Distribuir conteúdos nos canais digitais.</li>
+                    <li><strong>05. Promoção:</strong> Divulgar produtos e serviços.</li>
+                    <li><strong>06. Propagação:</strong> Estimular o compartilhamento.</li>
+                    <li><strong>07. Personalização:</strong> Adaptar a comunicação ao público.</li>
+                    <li><strong>08. Precisão:</strong> Mensurar resultados e otimizar estratégias.</li>
 
                 </ul>
 
@@ -529,25 +536,19 @@
         <a href="https://www.facebook.com/douglas.rodrigues.medeiros.2025"
            target="_blank"
            rel="noopener noreferrer">
-
             Facebook
-
         </a>
 
         <a href="https://www.instagram.com/marketing_global_youtube/"
            target="_blank"
            rel="noopener noreferrer">
-
             Instagram
-
         </a>
 
         <a href="https://www.youtube.com/@MarketingGlobalDigital"
            target="_blank"
            rel="noopener noreferrer">
-
             YouTube
-
         </a>
 
     </section>
